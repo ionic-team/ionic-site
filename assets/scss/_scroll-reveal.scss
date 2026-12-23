@@ -1,0 +1,50 @@
+//
+// Scroll-triggered reveal animations.
+// JS (assets/js/scroll-reveal.js) adds `.reveal` to eligible elements and
+// `.is-visible` once they enter the viewport. Elements are never hidden
+// without JS, so content stays accessible if scripts fail.
+//
+
+.reveal {
+  opacity: 0;
+  transform: translate3d(0, 24px, 0);
+  transition: opacity 600ms ease, transform 600ms ease;
+  transition-delay: var(--reveal-delay, 0ms);
+}
+
+.reveal.is-visible {
+  opacity: 1;
+  transform: none;
+}
+
+.reveal--fade {
+  transform: none;
+}
+
+.reveal--left {
+  transform: translate3d(-32px, 0, 0);
+}
+
+.reveal--right {
+  transform: translate3d(32px, 0, 0);
+}
+
+.reveal--down {
+  transform: translate3d(0, -24px, 0);
+}
+
+@media (prefers-reduced-motion: reduce) {
+  .reveal {
+    opacity: 1;
+    transform: none;
+    transition: none;
+  }
+}
+
+@media print {
+  .reveal {
+    opacity: 1 !important;
+    transform: none !important;
+    transition: none !important;
+  }
+}

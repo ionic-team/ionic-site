@@ -1,6 +1,5 @@
 {
   "compilerOptions": {
-    "allowSyntheticDefaultImports": true,
     "allowUnreachableCode": false,
     "declaration": false,
     "experimentalDecorators": true,
@@ -8,18 +7,17 @@
       "dom",
       "es2015"
     ],
-    "moduleResolution": "node",
+    "moduleResolution": "bundler",
     "module": "esnext",
     "target": "es2017",
     "noUnusedLocals": true,
     "noUnusedParameters": true,
     "jsx": "react",
     "jsxFactory": "h",
-    "resolveJsonModule": true,
+    "resolveJsonModule": true
   },
   "include": [
-    "assets/stencil",
-    "types/jsx.d.ts"
+    "assets/stencil"
   ],
   "exclude": [
     "node_modules"
